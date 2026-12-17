@@ -2,7 +2,7 @@
 
 **Une mémoire pour agents IA où les entrées se déposent dans des fiches, par lots. Un seul rédacteur, du Markdown, rien de perdu.**
 
-> Nom provisoire. État : débuts (0.1). Utilisé en production par Moris, l'assistant personnel qui fait aussi tourner
+> État : débuts (0.1). Utilisé en production par Moris, l'assistant personnel qui fait aussi tourner
 > [IndexTrail](https://indextrail.pages.dev). sedimo est la version générique, réécrite, de la mémoire de Moris,
 > sans aucune donnée personnelle.
 

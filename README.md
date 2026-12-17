@@ -2,7 +2,7 @@
 
 **A memory for AI agents where entries settle into notes in batches. One writer, plain Markdown, nothing lost.**
 
-> Provisional name. Status: early (0.1). Used in production by Moris, the personal assistant that also runs
+> Status: early (0.1). Used in production by Moris, the personal assistant that also runs
 > [IndexTrail](https://indextrail.pages.dev). sedimo is the generic rewrite of Moris's memory, with no personal data.
 
 Agents are bad at editing their own memory. They overwrite facts, duplicate them across pages, keep stale ones, and
